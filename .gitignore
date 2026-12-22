@@ -30,6 +30,8 @@ notes.json
 settings.json
 currency_rates.json
 spotlight_usage.json
+ai_history.json
+audio_prefs.json
 clipboard_images/
 
 # IDE and editor files

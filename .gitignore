@@ -1,0 +1,42 @@
+# Build artifacts and compiled binaries
+build/
+dist/
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.ico
+*.user
+*.suo
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pfx
+*.snk
+*.key
+*.pem
+secrets.json
+appsettings.Local.json
+
+# Logs, caches, and runtime data
+*.log
+*.log.prev
+*.tmp
+clipboard_history.json
+notes.json
+settings.json
+currency_rates.json
+spotlight_usage.json
+clipboard_images/
+
+# IDE and editor files
+.vs/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+.DS_Store
